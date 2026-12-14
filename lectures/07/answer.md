@@ -364,10 +364,10 @@ Nova Liteの入力100万トークンあたり0.06米ドル、出力100万トー�
 
 <!-- 実装まで進んだら書きます。 -->
 
-- 変更したところと理由：
-- plan の差分（最後の行と、変わるリソース）：
-- 変更の前後の結果（同じ質問での違い）：
-- 戻し方と、戻した結果：
+- 変更したところと理由：terraform.tfvars の model_id をNova LiteからNova Microに変更した。モデルを切り替えたときのTerraformの動作を確認するため。
+- plan の差分（最後の行と、変わるリソース）：Plan: 0 to add, 1 to change, 0 to destroy.。LambdaのMODEL_IDのみ変更され、リソースの追加・削除はなかった。
+- 変更の前後の結果（同じ質問での違い）：Nova Microへの再デプロイは成功した。回答内容の比較は未実施。
+- 戻し方と、戻した結果：odel_idをNova Liteに戻し、変更計画を確認して再度applyした。Apply complete! Resources: 0 added, 1 changed, 0 destroyed.となり、元のモデル設定に戻した。
 
 ### 発展1 の記録
 
